@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link rel="icon" href="./globe.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+  </head>
+  <body>
+    
+       <section class="container-fluid p-0">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-black px-4">
+
+  
+    <a class="navbar-brand" href="index.html">
+      <img src="https://preview.colorlib.com/theme/hiroto/img/logo.png" alt="logo" height="40">
+    </a>
+
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+      <ul class="navbar-nav ms-4 mb-2 mb-lg-0">
+
+        <li class="nav-item">
+          <a class="nav-link active text-white" href="index.html">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link text-white" href="rooms.html">Rooms</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link text-white" href="about.html">About Us</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link text-white" href="pages.html">Pages</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link text-white" href="news.html">News</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link text-white" href="contact.html">Contact</a>
+        </li>
+
+      </ul>
+
+      <!-- RIGHT SIDE BUTTON -->
+      <div class="ms-auto">
+        <a href="#" class="btn btn-light fw-bold">Book Now →</a>
+      </div>
+
+    </div>
+  </nav>
+</section>
+    
+
+<section class="hero-section">
+
+  <!-- TEXT -->
+  <div class="hero-content text-center text-white">
+    <h5>WELCOME HIROTO</h5>
+    <h1>Experience the greatest for your holidays.</h1>
+  </div>
+
+  <!-- BOOKING BOX -->
+  <div class="container booking-box">
+    <div class="row bg-white p-4 align-items-center">
+
+      <!-- LOCATION -->
+      <div class="col-md-3">
+        <label>Location</label>
+        <div class="input-group">
+          <input type="text" class="form-control" placeholder="Search Location">
+          <span class="input-group-text"><i class="fas fa-search-location"></i></span>
+        </div>
+      </div>
+
+      <!-- CHECK IN -->
+      <div class="col-md-2">
+        <label>Check In</label>
+        <input type="date" class="form-control">
+      </div>
+
+      <!-- CHECK OUT -->
+      <div class="col-md-2">
+        <label>Check Out</label>
+        <input type="date" class="form-control">
+      </div>
+
+      <!-- PERSON -->
+      <div class="col-md-3">
+        <label>Person</label>
+        <select class="form-select">
+          <option>2 Adult, 1 Children</option>
+          <option>1 Adult</option>
+        </select>
+      </div>
+
+      <!-- BUTTON -->
+      <div class="col-md-2 text-center">
+        <button class="btn book-btn w-100 btn-dark">Book Now →</button>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+
+<section class="about py-5">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- LEFT TEXT -->
+      <div class="col-12 col-md-6 text-center text-md-start">
+        <h2 class="text-warning">About Us</h2>
+        <p><b>Welcome Hiroto Hotel In Street L’Abreuvoir</b></p>
+        <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit...</p>
+        <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium...</p>
+        <img src="sign.png" alt="" class="img-fluid">
+      </div>
+
+      <!-- RIGHT IMAGE -->
+      <div class="col-12 col-md-6 about-img text-center">
+        <img src="index2.png" class="img-fluid">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="services py-5">
+  <div class="container">
+    <div class="row text-center">
+
+      <!-- ITEM 1 -->
+      <div class="col-12 col-md-6 col-lg-4 mb-4">
+        <i class="fas fa-wifi service-icon"></i>
+        <h5 class="fw-bold mt-3">Free Wi-Fi</h5>
+        <p>The massive investment in a hotel or resort requires constant reviews...</p>
+      </div>
+
+      <!-- ITEM 2 -->
+      <div class="col-12 col-md-6 col-lg-4 mb-4">
+        <i class="fas fa-swimming-pool service-icon"></i>
+        <h5 class="fw-bold mt-3">Premium Pool</h5>
+        <p>Choose from 4 unique ready made concepts, let us help you create...</p>
+      </div>
+
+      <!-- ITEM 3 -->
+      <div class="col-12 col-md-6 col-lg-4 mb-4">
+        <i class="fas fa-coffee service-icon"></i>
+        <h5 class="fw-bold mt-3">Coffee Maker</h5>
+        <p>HCA's Owner's Representation is taking care of just these important factors...</p>
+      </div>
+
+      <!-- ITEM 4 -->
+      <div class="col-12 col-md-6 col-lg-4 mb-4">
+        <i class="fas fa-wine-glass-alt service-icon"></i>
+        <h5 class="fw-bold mt-3">Bar Wine</h5>
+        <p>For properties with third party management companies, HCA Consultants...</p>
+      </div>
+
+      <!-- ITEM 5 -->
+      <div class="col-12 col-md-6 col-lg-4 mb-4">
+        <i class="fas fa-tv service-icon"></i>
+        <h5 class="fw-bold mt-3">TV HD</h5>
+        <p>We provide a critical analysis of a hotel's marketing strategy...</p>
+      </div>
+
+      <!-- ITEM 6 -->
+      <div class="col-12 col-md-6 col-lg-4 mb-4">
+        <i class="fas fa-utensils service-icon"></i>
+        <h5 class="fw-bold mt-3">Restaurant</h5>
+        <p>A hotel and restaurant investment deserves careful planning...</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="rooms py-5">
+  <div class="container">
+
+    <!-- HEADING -->
+    <p class="text-warning text-center">OUR ROOM</p>
+    <h2 class="text-center fw-bold mb-5">Explore Our Hotel</h2>
+
+    <div class="row">
+
+      <!-- ROOM CARD -->
+      <div class="col-12 col-md-6 col-lg-3 mb-4">
+        <div class="room-card">
+          <img src="room1.jpg" class="img-fluid">
+
+          <div class="room-info">
+            <h5>Deluxe Room</h5>
+            <p class="price"><span>$</span>55 <small>/day</small></p>
+          </div>
+
+          <div class="room-hover">
+            <a href="#" class="btn btn-light">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- COPY SAME FOR 4 IMAGES -->
+      <div class="col-12 col-md-6 col-lg-3 mb-4">
+        <div class="room-card">
+          <img src="room2.jpg" class="img-fluid">
+          <div class="room-info">
+            <h5>Deluxe Room</h5>
+            <p class="price"><span>$</span>55 <small>/day</small></p>
+          </div>
+          <div class="room-hover">
+            <a href="#" class="btn btn-light">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-3 mb-4">
+        <div class="room-card">
+          <img src="room3.jpg" class="img-fluid">
+          <div class="room-info">
+            <h5>Deluxe Room</h5>
+            <p class="price"><span>$</span>55 <small>/day</small></p>
+          </div>
+          <div class="room-hover">
+            <a href="#" class="btn btn-light">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-3 mb-4">
+        <div class="room-card">
+          <img src="room4.jpg" class="img-fluid">
+          <div class="room-info">
+            <h5>Deluxe Room</h5>
+            <p class="price"><span>$</span>55 <small>/day</small></p>
+          </div>
+          <div class="room-hover">
+            <a href="#" class="btn btn-light">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA SECTION -->
+<section class="container-fluid py-5" >
+  <div class="container">
+    <div class="row align-items-center text-center text-md-start">
+      
+      <!-- LEFT TEXT -->
+      <div class="col-12 col-md-8 mb-3 mb-md-0">
+        <h3 class="fw-bold text-black">
+          Planning your next trip? Save up to 25% on your hotel
+        </h3>
+      </div>
+
+      <!-- RIGHT BUTTON -->
+      <div class="col-12 col-md-4 text-center text-md-end">
+        <a href="#" class="btn btn-warning fw-bold px-4 py-2">
+          Explorer More
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="testimonial-section">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- LEFT IMAGE -->
+      <div class="col-12 col-md-6 mb-4 mb-md-0 testimonial-img">
+        <img src="testimonial.jpg" alt="">
+      </div>
+
+      <!-- RIGHT CONTENT -->
+      <div class="col-12 col-md-6">
+
+        <p class="sub-heading">Testimonials</p>
+        <h3 class="fw-bold">What do customers say about us?</h3>
+
+        <!-- CAROUSEL -->
+        <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+
+          <!-- INDICATORS (DOTS) -->
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2"></button>
+            <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="3"></button>
+          </div>
+
+          <div class="carousel-inner">
+
+            <!-- ITEM 1 -->
+            <div class="carousel-item active">
+             <p class="d-flex justify-content-between align-items-center">
+  <strong>Detailed Review:</strong>
+
+  <span class="stars text-warning">
+    ★★★★☆
+  </span>
+</p>
+
+              <p>
+                Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur...
+              </p>
+
+              <p class="client-name">John Smith</p>
+
+              <div class="d-flex justify-content-between align-items-center">
+                <span>Director Colorlib</span>
+
+                <div class="social-icons">
+                  <i class="fab fa-facebook-f"></i>
+                  <i class="fab fa-twitter"></i>
+                  <i class="fab fa-linkedin-in"></i>
+                </div>
+              </div>
+            </div>
+
+
+
+
+
+
+            <!-- ITEM 2 -->
+            <div class="carousel-item">
+              <p><strong>Detailed Review:</strong>
+                <span class="stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="far fa-star"></i>
+                  <i class="far fa-star"></i>
+                </span>
+              </p>
+              <p>Great service and comfortable stay experience...</p>
+              <p class="client-name">Sarah Lee</p>
+              <div class="d-flex justify-content-between">
+                <span>Manager</span>
+                <div class="social-icons">
+                  <i class="fab fa-facebook-f"></i>
+                  <i class="fab fa-twitter"></i>
+                  <i class="fab fa-linkedin-in"></i>
+                </div>
+              </div>
+            </div>
+
+            <!-- ITEM 3 -->
+            <div class="carousel-item">
+              <p><strong>Detailed Review:</strong>
+                <span class="stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </span>
+              </p>
+              <p>Excellent hospitality and amazing ambiance...</p>
+              <p class="client-name">Michael John</p>
+              <div class="d-flex justify-content-between">
+                <span>CEO</span>
+                <div class="social-icons">
+                  <i class="fa-brands fa-facebook"></i>
+                  <i class="fa-brands fa-twitter"></i>
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </div>
+              </div>
+            </div>
+
+            <!-- ITEM 4 -->
+            <div class="carousel-item">
+              <p><strong>Detailed Review:</strong>
+                <span class="stars">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="far fa-star"></i>
+                  <i class="far fa-star"></i>
+                </span>
+              </p>
+              <p>Nice place with friendly staff...</p>
+              <p class="client-name">Emma Watson</p>
+              <div class="d-flex justify-content-between">
+                <span>Designer</span>
+                <div class="social-icons">
+                  <i class="fab fa-facebook-f"></i>
+                  <i class="fab fa-twitter"></i>
+                  <i class="fab fa-linkedin-in"></i>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- ARROWS -->
+          <!-- <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+
+          <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+          </button> -->
+
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="booking-section text-center mt-5">
+  <div class="container">
+    
+    <p class="sub-heading">WHY CHOOSE US</p>
+
+    <h2 class="main-heading text-white">
+      Contact us now to get the latest deals and for the next booking
+    </h2>
+
+    <a href="#" class="btn btn-light text-dark mt-3">Booking Now</a>
+
+  </div>
+</section>
+
+
+
+<section class="gallery-section py-5">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- LEFT SIDE -->
+      <div class="col-12 col-md-6">
+        <p class="sub-heading">OUR GALLERY</p>
+        <h2 class="main-heading">
+          Explore The Most Beautiful In The Hotel
+        </h2>
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="col-12 col-md-6">
+        <p class="gallery-text">
+          Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Sunt in culpa qui officia deserunt mollit anim.
+        </p>
+
+        <a href="#" class="btn gallery-btn mt-3 btn-warning text-white">
+          View Gallery →
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<section class="gallery-carousel py-5">
+  <div class="container-fluid">
+
+    <div id="galleryCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+
+      <div class="carousel-inner">
+
+        <!-- SLIDE 1 -->
+        <div class="carousel-item active">
+          <div class="row g-3">
+
+            <div class="col-6 col-md-3">
+              <img src="gallery1.jpg" class="w-100 gallery-img">
+            </div>
+
+            <div class="col-6 col-md-3">
+              <img src="gallery2.jpg" class="w-100 gallery-img">
+            </div>
+
+            <div class="col-6 col-md-3">
+              <img src="gallery3.jpg" class="w-100 gallery-img">
+            </div>
+
+            <div class="col-6 col-md-3">
+              <img src="gallery4.jpg" class="w-100 gallery-img">
+            </div>
+
+          </div>
+        </div>
+
+        <!-- SLIDE 2 (same images repeat ya different use karo) -->
+        <div class="carousel-item">
+          <div class="row g-3">
+
+            <div class="col-6 col-md-3">
+              <img src="gallery1.jpg" class="w-100 gallery-img">
+            </div>
+
+            <div class="col-6 col-md-3">
+              <img src="gallery2.jpg" class="w-100 gallery-img">
+            </div>
+
+            <div class="col-6 col-md-3">
+              <img src="gallery3.jpg" class="w-100 gallery-img">
+            </div>
+
+            <div class="col-6 col-md-3">
+              <img src="gallery4.jpg" class="w-100 gallery-img">
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="news-section py-5">
+  <div class="container">
+
+    <!-- HEADING -->
+    <div class="text-center mb-5">
+      <p class="sub-heading">NEWS & EVENT</p>
+      <h2 class="fw-bold">From Our Blog</h2>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- CARD 1 -->
+      <div class="col-12 col-md-6">
+        <div class="row align-items-center g-3">
+          
+          <div class="col-6">
+            <img src="events1.jpg" class="w-100">
+          </div>
+
+          <div class="col-6">
+            <span class="tag">Hotel</span>
+            <h5 class="fw-bold mt-2">Ut enim ad minim veniam, quis nostrud</h5>
+            <p class="date"><i class="fa fa-calendar"></i> 19th March, 2019</p>
+            <a href="#" class="read-more">Read more</a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="col-12 col-md-6">
+        <div class="row align-items-center g-3">
+
+          <div class="col-6">
+            <img src="events2.jpg" class="w-100">
+          </div>
+
+          <div class="col-6">
+            <span class="tag">Restaurant</span>
+            <h5 class="fw-bold mt-2">Ut enim ad minim veniam, quis nostrud</h5>
+            <p class="date"><i class="fa fa-calendar"></i> 22th March, 2019</p>
+            <a href="#" class="read-more">Read more</a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="col-12 col-md-6">
+        <div class="row align-items-center g-3">
+
+          <div class="col-6 order-md-2">
+            <img src="events3.jpg" class="w-100">
+          </div>
+
+          <div class="col-6 order-md-1">
+            <span class="tag">Travel</span>
+            <h5 class="fw-bold mt-2">Ut enim ad minim veniam, quis nostrud</h5>
+            <p class="date"><i class="fa fa-calendar"></i> 25th March, 2019</p>
+            <a href="#" class="read-more">Read more</a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="col-12 col-md-6">
+        <div class="row align-items-center g-3">
+
+          <div class="col-6 order-md-2">
+            <img src="events4.jpg" class="w-100">
+          </div>
+
+          <div class="col-6 order-md-1">
+            <span class="tag">Booking</span>
+            <h5 class="fw-bold mt-2">Ut enim ad minim veniam, quis nostrud</h5>
+            <p class="date"><i class="fa fa-calendar"></i> 29th March, 2019</p>
+            <a href="#" class="read-more">Read more</a>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- FOOTER -->
+<footer class="footer-section">
+  <div class="footer-overlay">
+    <div class="container">
+
+      <!-- TOP LOGOS -->
+      <div class="row text-center footer-logos">
+        <div class="col-6 col-md mb-3"><img src="logo-1.png" class="img-fluid"></div>
+        <div class="col-6 col-md mb-3"><img src="logo-2.png" class="img-fluid"></div>
+        <div class="col-6 col-md mb-3"><img src="logo-3.png" class="img-fluid"></div>
+        <div class="col-6 col-md mb-3"><img src="logo-4.png" class="img-fluid"></div>
+        <div class="col-6 col-md mb-3"><img src="logo-5.png" class="img-fluid"></div>
+      </div>
+
+      <div class="footer-line"></div>
+
+      <!-- MAIN CONTENT -->
+      <div class="row text-center text-md-start">
+
+        <!-- LEFT -->
+        <div class="col-12 col-md-4 mb-4">
+          <img src="mainlogo.png" class="main-logo mb-3 img-fluid">
+
+          <p>(123) 456-78-91096</p>
+          <p>Ernser Vista Suite 437, NY</p>
+          <p>Info.colorlib@gmail.com</p>
+
+          <div class="footer-icons mt-3 d-flex justify-content-center justify-content-md-start">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-linkedin-in"></i>
+            <i class="fab fa-youtube"></i>
+          </div>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="col-12 col-md-4 mb-4">
+          <h5 class="fw-bold">Quick Link</h5>
+
+          <div class="row">
+            <div class="col-6 footer-links">
+              <a href="#">Home</a>
+              <a href="#">Booking</a>
+              <a href="#">About Us</a>
+              <a href="#">Review</a>
+              <a href="#">Contact</a>
+            </div>
+
+            <div class="col-6 footer-links">
+              <a href="#">Services</a>
+              <a href="#">Our Room</a>
+              <a href="#">Restaurants</a>
+              <a href="#">Payments</a>
+              <a href="#">Events</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- SUBSCRIBE -->
+        <div class="col-12 col-md-4 mb-4">
+          <h5 class="fw-bold">Subscribe our newsletter</h5>
+
+          <div class="d-flex subscribe-form mt-3">
+            <input type="email" placeholder="Your E-mail Address" class="w-100">
+            <button>Subscribe</button>
+          </div>
+
+          <h6 class="fw-bold mt-4">Find Us:</h6>
+
+          <div class="footer-icons mt-2 d-flex justify-content-center justify-content-md-start">
+            <i class="fas fa-map-marker-alt"></i>
+            <i class="fas fa-phone"></i>
+            <i class="fas fa-envelope"></i>
+            <i class="fas fa-globe"></i>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- BOTTOM LINE -->
+      <div class="footer-line"></div>
+
+      <!-- COPYRIGHT -->
+      <div class="row footer-bottom">
+        <div class="col-12 col-md-8 mb-2 mb-md-0 text-center text-md-start">
+          <p>
+            Copyright © 2026 All rights reserved | This template is made with 
+            <i class="fa-solid fa-heart"></i> by Colorlib
+          </p>
+        </div>
+
+        <div class="col-12 col-md-4 text-center text-md-end">
+          <a href="#" class="text-light me-3">Terms Of Use</a>
+          <a href="#" class="text-light">Privacy Policy</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+  </body>
+</html>

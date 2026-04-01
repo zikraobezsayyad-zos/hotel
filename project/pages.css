@@ -1,0 +1,174 @@
+/* ================= NAVBAR ================= */
+.navbar {
+  padding: 15px 0;
+}
+
+.nav-link {
+  margin-right: 15px;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #c59d5f !important;
+}
+
+.btn-light {
+  padding: 8px 18px;
+}
+
+@media (max-width: 991px) {
+  .nav-link {
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+}
+
+.carousel-item img {
+  height: 90vh;
+  object-fit: cover;
+}
+
+/* Mobile ke liye */
+@media (max-width: 768px) {
+  .carousel-item img {
+    height: 50vh;
+  }
+}
+
+section img {
+  object-fit: contain;
+}
+
+.btn-warning {
+  background-color: #f4b400;
+  border: none;
+}
+
+.btn-warning:hover {
+  background-color: #d89e00;
+}
+
+section p {
+  line-height: 1.8;
+  font-size: 15px;
+}
+
+
+/* Arrow list style */
+.custom-list {
+  list-style: none;
+  padding: 0;
+}
+
+.custom-list li {
+  position: relative;
+  padding-left: 25px;
+  margin-bottom: 10px;
+}
+
+.custom-list li::before {
+  content: "➜";
+  position: absolute;
+  left: 0;
+  color: #f4b400; /* yellow */
+  font-weight: bold;
+}
+
+/* Facility icons */
+.facility-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.facility-item i {
+  color: #f4b400; /* yellow */
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+/* ================= FOOTER ================= */
+.footer-section {
+  background: url('footer.jpg') center/cover no-repeat;
+  color: white;
+}
+
+.footer-overlay {
+  background: rgba(0,0,0,0.88);
+  padding: 60px 0 30px;
+}
+
+.footer-logos img {
+  max-height: 40px;
+  opacity: 0.8;
+  width: 100%;
+}
+
+.footer-line {
+  border-top: 1px solid rgba(255,255,255,0.2);
+  margin: 30px 0;
+}
+
+.footer-section p {
+  color: #ccc;
+  font-size: 14px;
+}
+
+.footer-icons i {
+  margin-right: 12px;
+  cursor: pointer;
+}
+
+.footer-icons i:hover {
+  color: #f4b400;
+}
+
+.footer-links a {
+  display: block;
+  color: #ccc;
+  margin-bottom: 8px;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: white;
+}
+
+.subscribe-form {
+  gap: 5px;
+}
+
+.subscribe-form input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+}
+
+.subscribe-form button {
+  background: #f4b400;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+}
+
+.footer-bottom {
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* MOBILE FIX */
+@media (max-width: 576px) {
+  .subscribe-form {
+    flex-direction: column;
+  }
+
+  .subscribe-form button {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .footer-section {
+    text-align: center;
+  }
+}

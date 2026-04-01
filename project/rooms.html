@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link rel="icon" href="./globe.png" type="image/png">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="rooms.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+  </head>
+  <body>
+    <section class="container-fluid p-0">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-black px-4">
+
+    <!-- LOGO -->
+    <a class="navbar-brand" href="index.html">
+      <img src="https://preview.colorlib.com/theme/hiroto/img/logo.png" alt="logo" height="40">
+    </a>
+
+    <!-- TOGGLE BUTTON (MOBILE) -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- MENU -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+      <ul class="navbar-nav ms-4 mb-2 mb-lg-0">
+
+        <li class="nav-item">
+          <a class="nav-link active text-white" href="index.html">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link text-white" href="rooms.html">Rooms</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link text-white" href="about.html">About Us</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link text-white" href="pages.html">Pages</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link text-white" href="news.html">News</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link text-white" href="contact.html">Contact</a>
+        </li>
+
+      </ul>
+
+      <!-- RIGHT SIDE BUTTON -->
+      <div class="ms-auto">
+        <a href="#" class="btn btn-light fw-bold">Book Now →</a>
+      </div>
+
+    </div>
+  </nav>
+</section>
+
+
+<!-- HERO SECTION START -->
+<section class="room-hero d-flex align-items-center justify-content-center text-center">
+  <div class="overlay"></div>
+
+  <div class="content text-white">
+    <h1 class="fw-bold display-4">Our Room</h1>
+
+    <p class="mt-3">
+      <a href="index.html" class="text-white text-decoration-none">Home</a> 
+      <span class="mx-2">></span> 
+      <a href="rooms.html" class="text-white text-decoration-none">Rooms</a>
+    </p>
+  </div>
+</section>
+<!-- HERO SECTION END -->
+
+
+
+<section class="container py-5">
+  <div class="row align-items-center">
+
+    <!-- LEFT SIDE (ROOM DETAILS) -->
+    <div class="col-12 col-lg-6 mb-4 mb-lg-0">
+
+      <h2 class="fw-bold">Premium King Room</h2>
+
+      <!-- PRICE -->
+      <h3 class="mt-3">
+        <sup>$</sup><span class="price">99</span><sub>/day</sub>
+      </h3>
+
+      <!-- DETAILS -->
+      <p class="mt-3 mb-1"><strong>Size:</strong> 30 ft</p>
+      <p class="mb-1"><strong>Capacity:</strong> Max person 3</p>
+      <p class="mb-1"><strong>Bed:</strong> King Beds</p>
+      <p class="mb-1"><strong>Services:</strong> Wifi, Television, Bathroom...</p>
+      <p class="mb-3"><strong>View:</strong> Sea View</p>
+
+      <!-- VIEW DETAILS -->
+      <a href="room-details.html" class="view-link">View Details</a>
+
+    </div>
+
+
+    <!-- RIGHT SIDE (CAROUSEL) -->
+    <div class="col-12 col-lg-6">
+
+      <div id="roomCarousel" class="carousel slide" data-bs-ride="carousel">
+
+        <div class="carousel-inner rounded">
+
+          <div class="carousel-item active">
+            <img src="room1.jpg" class="d-block w-100" alt="">
+          </div>
+
+          <div class="carousel-item">
+            <img src="room2.jpg" class="d-block w-100" alt="">
+          </div>
+
+          <div class="carousel-item">
+            <img src="room3.jpg" class="d-block w-100" alt="">
+          </div>
+
+          <div class="carousel-item">
+            <img src="room4.jpg" class="d-block w-100" alt="">
+          </div>
+
+        </div>
+
+        <!-- ARROWS -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#roomCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#roomCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="container py-5">
+  <div class="row align-items-center">
+
+    <!-- LEFT SIDE (CAROUSEL) -->
+    <div class="col-12 col-lg-6 mb-4 mb-lg-0">
+
+      <div id="deluxeCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+
+        <div class="carousel-inner rounded">
+
+          <div class="carousel-item active">
+            <img src="room1.jpg" class="d-block w-100" alt="">
+          </div>
+
+          <div class="carousel-item">
+            <img src="room2.jpg" class="d-block w-100" alt="">
+          </div>
+
+          <div class="carousel-item">
+            <img src="room3.jpg" class="d-block w-100" alt="">
+          </div>
+
+          <div class="carousel-item">
+            <img src="room4.jpg" class="d-block w-100" alt="">
+          </div>
+
+        </div>
+
+        <!-- ARROWS -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#deluxeCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#deluxeCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+
+      </div>
+
+    </div>
+
+
+    <!-- RIGHT SIDE (ROOM DETAILS) -->
+    <div class="col-12 col-lg-6">
+
+      <h2 class="fw-bold">Deluxe Room</h2>
+
+      <!-- PRICE -->
+      <h3 class="mt-3">
+        <sup>$</sup><span class="price">86</span><sub>/day</sub>
+      </h3>
+
+      <!-- DETAILS -->
+      <p class="mt-3 mb-1"><strong>Size:</strong> 30 ft</p>
+      <p class="mb-1"><strong>Capacity:</strong> Max person 3</p>
+      <p class="mb-1"><strong>Bed:</strong> King Beds</p>
+      <p class="mb-1"><strong>Services:</strong> Wifi, Television, Bathroom...</p>
+      <p class="mb-3"><strong>View:</strong> Sea View</p>
+
+      <!-- VIEW DETAILS -->
+      <a href="room-details.html" class="view-link">View Details</a>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="container py-5">
+  <div class="row align-items-center">
+
+    <!-- LEFT SIDE (ROOM DETAILS) -->
+    <div class="col-12 col-lg-6 mb-4 mb-lg-0">
+
+      <h2 class="fw-bold">Double Room</h2>
+
+      <!-- PRICE -->
+      <h3 class="mt-3">
+        <sup>$</sup><span class="price">71</span><sub>/day</sub>
+      </h3>
+
+      <!-- DETAILS -->
+      <p class="mt-3 mb-1"><strong>Size:</strong> 30 ft</p>
+      <p class="mb-1"><strong>Capacity:</strong> Max person 3</p>
+      <p class="mb-1"><strong>Bed:</strong> King Beds</p>
+      <p class="mb-1"><strong>Services:</strong> Wifi, Television, Bathroom...</p>
+      <p class="mb-3"><strong>View:</strong> Sea View</p>
+
+      <!-- VIEW DETAILS -->
+      <a href="room-details.html" class="view-link">View Details</a>
+
+    </div>
+
+
+    <!-- RIGHT SIDE (CAROUSEL) -->
+    <div class="col-12 col-lg-6">
+
+      <div id="doubleCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+
+        <div class="carousel-inner rounded">
+
+          <div class="carousel-item active">
+            <img src="room1.jpg" class="d-block w-100" alt="">
+          </div>
+
+          <div class="carousel-item">
+            <img src="room2.jpg" class="d-block w-100" alt="">
+          </div>
+
+          <div class="carousel-item">
+            <img src="room3.jpg" class="d-block w-100" alt="">
+          </div>
+
+          <div class="carousel-item">
+            <img src="room4.jpg" class="d-block w-100" alt="">
+          </div>
+
+        </div>
+
+        <!-- ARROWS -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#doubleCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#doubleCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="container py-5">
+  <div class="row align-items-center">
+
+    <!-- LEFT SIDE (CAROUSEL) -->
+    <div class="col-12 col-lg-6 mb-4 mb-lg-0">
+
+      <div id="luxuryCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+
+        <div class="carousel-inner rounded">
+
+          <div class="carousel-item active">
+            <img src="room1.jpg" class="d-block w-100" alt="">
+          </div>
+
+          <div class="carousel-item">
+            <img src="room2.jpg" class="d-block w-100" alt="">
+          </div>
+
+          <div class="carousel-item">
+            <img src="room3.jpg" class="d-block w-100" alt="">
+          </div>
+
+          <div class="carousel-item">
+            <img src="room4.jpg" class="d-block w-100" alt="">
+          </div>
+
+        </div>
+
+        <!-- ARROWS -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#luxuryCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#luxuryCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+
+      </div>
+
+    </div>
+
+
+    <!-- RIGHT SIDE (ROOM DETAILS) -->
+    <div class="col-12 col-lg-6">
+
+      <h2 class="fw-bold">Luxury Room</h2>
+
+      <!-- PRICE -->
+      <h3 class="mt-3">
+        <sup>$</sup><span class="price">79</span><sub>/day</sub>
+      </h3>
+
+      <!-- DETAILS -->
+      <p class="mt-3 mb-1"><strong>Size:</strong> 30 ft</p>
+      <p class="mb-1"><strong>Capacity:</strong> Max person 3</p>
+      <p class="mb-1"><strong>Bed:</strong> King Beds</p>
+      <p class="mb-1"><strong>Services:</strong> Wifi, Television, Bathroom...</p>
+      <p class="mb-3"><strong>View:</strong> Sea View</p>
+
+      <!-- VIEW DETAILS -->
+      <a href="room-details.html" class="view-link">View Details</a>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="py-4">
+  <div class="container d-flex justify-content-center">
+
+    <nav>
+      <ul class="pagination custom-pagination">
+
+        <li class="page-item">
+          <a class="page-link" href="rooms.html">1</a>
+        </li>
+
+        <li class="page-item">
+          <a class="page-link" href="rooms.html">2</a>
+        </li>
+
+        <li class="page-item">
+          <a class="page-link" href="rooms.html">Next →</a>
+        </li>
+
+      </ul>
+    </nav>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer-section">
+  <div class="footer-overlay">
+    <div class="container">
+
+      <!-- TOP LOGOS -->
+      <div class="row text-center footer-logos">
+        <div class="col-6 col-md mb-3"><img src="logo-1.png" class="img-fluid"></div>
+        <div class="col-6 col-md mb-3"><img src="logo-2.png" class="img-fluid"></div>
+        <div class="col-6 col-md mb-3"><img src="logo-3.png" class="img-fluid"></div>
+        <div class="col-6 col-md mb-3"><img src="logo-4.png" class="img-fluid"></div>
+        <div class="col-6 col-md mb-3"><img src="logo-5.png" class="img-fluid"></div>
+      </div>
+
+      <div class="footer-line"></div>
+
+      <!-- MAIN CONTENT -->
+      <div class="row text-center text-md-start">
+
+        <!-- LEFT -->
+        <div class="col-12 col-md-4 mb-4">
+          <img src="mainlogo.png" class="main-logo mb-3 img-fluid">
+
+          <p>(123) 456-78-91096</p>
+          <p>Ernser Vista Suite 437, NY</p>
+          <p>Info.colorlib@gmail.com</p>
+
+          <div class="footer-icons mt-3 d-flex justify-content-center justify-content-md-start">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-linkedin-in"></i>
+            <i class="fab fa-youtube"></i>
+          </div>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="col-12 col-md-4 mb-4">
+          <h5 class="fw-bold">Quick Link</h5>
+
+          <div class="row">
+            <div class="col-6 footer-links">
+              <a href="#">Home</a>
+              <a href="#">Booking</a>
+              <a href="#">About Us</a>
+              <a href="#">Review</a>
+              <a href="#">Contact</a>
+            </div>
+
+            <div class="col-6 footer-links">
+              <a href="#">Services</a>
+              <a href="#">Our Room</a>
+              <a href="#">Restaurants</a>
+              <a href="#">Payments</a>
+              <a href="#">Events</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- SUBSCRIBE -->
+        <div class="col-12 col-md-4 mb-4">
+          <h5 class="fw-bold">Subscribe our newsletter</h5>
+
+          <div class="d-flex subscribe-form mt-3">
+            <input type="email" placeholder="Your E-mail Address" class="w-100">
+            <button>Subscribe</button>
+          </div>
+
+          <h6 class="fw-bold mt-4">Find Us:</h6>
+
+          <div class="footer-icons mt-2 d-flex justify-content-center justify-content-md-start">
+            <i class="fas fa-map-marker-alt"></i>
+            <i class="fas fa-phone"></i>
+            <i class="fas fa-envelope"></i>
+            <i class="fas fa-globe"></i>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- BOTTOM LINE -->
+      <div class="footer-line"></div>
+
+      <!-- COPYRIGHT -->
+      <div class="row footer-bottom">
+        <div class="col-12 col-md-8 mb-2 mb-md-0 text-center text-md-start">
+          <p>
+            Copyright © 2026 All rights reserved | This template is made with 
+            <i class="fa-solid fa-heart"></i> by Colorlib
+          </p>
+        </div>
+
+        <div class="col-12 col-md-4 text-center text-md-end">
+          <a href="#" class="text-light me-3">Terms Of Use</a>
+          <a href="#" class="text-light">Privacy Policy</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+  </body>
+</html>

@@ -1,0 +1,146 @@
+/* ================= NAVBAR ================= */
+.navbar {
+  padding: 15px 0;
+}
+
+.nav-link {
+  margin-right: 15px;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #c59d5f !important;
+}
+
+.btn-light {
+  padding: 8px 18px;
+}
+
+@media (max-width: 991px) {
+  .nav-link {
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+}
+
+/* Navbar height approx 70px hai (adjust if needed) */
+.map-full {
+  width: 100%;
+  height: calc(100vh - 70px);
+}
+
+.map-full iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Remove default border & give minimal look */
+.contact-form .form-control {
+  border: none;
+  border-bottom: 1px solid #ccc;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.contact-form .form-control:focus {
+  border-bottom: 1px solid #f4b400;
+  box-shadow: none;
+}
+
+/* Send button style */
+.send-btn {
+  color: black;
+  text-decoration: none;
+  border-bottom: 2px solid #f4b400;
+  font-weight: 500;
+}
+
+.send-btn:hover {
+  color: #f4b400;
+}
+
+/* ================= FOOTER ================= */
+.footer-section {
+  background: url('footer.jpg') center/cover no-repeat;
+  color: white;
+}
+
+.footer-overlay {
+  background: rgba(0,0,0,0.88);
+  padding: 60px 0 30px;
+}
+
+.footer-logos img {
+  max-height: 40px;
+  opacity: 0.8;
+  width: 100%;
+}
+
+.footer-line {
+  border-top: 1px solid rgba(255,255,255,0.2);
+  margin: 30px 0;
+}
+
+.footer-section p {
+  color: #ccc;
+  font-size: 14px;
+}
+
+.footer-icons i {
+  margin-right: 12px;
+  cursor: pointer;
+}
+
+.footer-icons i:hover {
+  color: #f4b400;
+}
+
+.footer-links a {
+  display: block;
+  color: #ccc;
+  margin-bottom: 8px;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: white;
+}
+
+.subscribe-form {
+  gap: 5px;
+}
+
+.subscribe-form input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+}
+
+.subscribe-form button {
+  background: #f4b400;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+}
+
+.footer-bottom {
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* MOBILE FIX */
+@media (max-width: 576px) {
+  .subscribe-form {
+    flex-direction: column;
+  }
+
+  .subscribe-form button {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .footer-section {
+    text-align: center;
+  }
+}
